@@ -31,9 +31,7 @@ namespace TIFTest
 
         public static byte[] GenerateRandomBytes(int size)
         {
-            byte[] rngOutput = new byte[size];
-            RNGCryptoServiceProvider rng = new RNGCryptoServiceProvider();
-            rng.GetBytes(rngOutput);
+            byte[] rngOutput = RandomNumberGenerator.GetBytes(size);
 
             return rngOutput;
         }
